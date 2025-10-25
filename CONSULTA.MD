@@ -185,7 +185,33 @@ En este ejemplo se puede ver cómo todo está organizado: el bloque product-card
 * **5.2.** Investiga sobre la **especificidad de CSS**. ¿Qué es y cómo puede generar conflictos al intentar sobreescribir un estilo de un framework? ¿Qué regla de estilo es más específica: la de una clase del framework (ej. `.btn-primary`) o una regla que tú escribas en tu CSS (ej. `#mi-boton-especial`)?
 * **5.3.** ¿Es técnicamente posible y/o recomendable usar Bootstrap, Tailwind CSS y una hoja de estilos propia en un mismo proyecto? Argumenta sobre los posibles conflictos (ej. reseteo de estilos, colisión de nombres de clases) y problemas de rendimiento que esto podría causar.
 
-**[ESPACIO PARA TU RESPUESTA 5]**
+**[RESPUESTA PREGUNTA 5
+5.1. Sí, es totalmente posible usar CSS personalizado junto a un framework. De hecho, es bastante común porque los frameworks no siempre tienen todo lo que se necesita para un diseño específico.
+
+La clave está en el orden de carga. Primero debe ir el framework y después el CSS personalizado:
+
+html<link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" href="mis-estilos.css">
+
+Esto funciona así porque CSS se aplica en cascada - lo que viene después puede sobreescribir lo que vino antes. Si se pone el CSS personalizado primero, el framework podría anular los estilos que se escribieron, y se perdería el trabajo. Con el CSS personalizado al final, se pueden modificar o ajustar los estilos del framework cuando sea necesario.
+
+5.2. La especificidad es el sistema que CSS usa para decidir qué estilo aplicar cuando hay conflicto. Es como una jerarquía de importancia.
+La especificidad se calcula así (de menos a más peso):
+
+Elementos HTML (ej. button) = 1 punto
+Clases (ej. .btn-primary) = 10 puntos
+IDs (ej. #mi-boton-especial) = 100 puntos
+
+Entonces, si Bootstrap tiene .btn-primary (10 puntos) y se escribe #mi-boton-especial (100 puntos), el ID gana siempre. Por eso a veces alguien intenta cambiar el color de un botón de Bootstrap con una clase y no funciona - el framework puede estar usando selectores más específicos o múltiples clases encadenadas que suman más puntos.
+Para sobreescribir estilos de un framework sin usar IDs (que no es muy recomendable), se puede aumentar la especificidad combinando selectores, por ejemplo: .mi-seccion .btn-primary tiene más peso que solo .btn-primary.
+5.3. Técnicamente es posible usar Bootstrap, Tailwind y CSS propio juntos, pero no es para nada recomendable. Sería como intentar cocinar con tres recetas diferentes al mismo tiempo.
+Conflictos que pueden aparecer:
+
+Reseteo de estilos: Cada framework maneja los estilos base de forma diferente. Bootstrap tiene su propio normalize, Tailwind tiene Preflight. Uno podría resetear lo que el otro configuró, causando inconsistencias raras.
+Colisión de nombres: Aunque Bootstrap y Tailwind usan convenciones diferentes, ambos pueden tener clases con nombres similares o que afecten las mismas propiedades. Por ejemplo, ambos tienen formas de manejar flexbox, y podrían pisarse entre sí.
+Problemas de rendimiento: Se estaría cargando muchísimo código innecesario. Bootstrap completo pesa alrededor de 150KB, Tailwind puede ser similar o más dependiendo de cómo se configure. Si se suman ambos más CSS personalizado, el navegador tiene que descargar, procesar y aplicar una cantidad enorme de estilos, haciendo que la página cargue más lento.
+
+Lo más sensato es elegir un solo framework según las necesidades del proyecto y complementarlo con CSS personalizado cuando haga falta. Usar ambos frameworks juntos demuestra falta de planificación y termina siendo más problema que solución.]**
 
 ---
 
