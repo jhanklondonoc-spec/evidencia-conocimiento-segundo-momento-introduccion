@@ -26,7 +26,34 @@ Consistencia en el diseño: Cuando estás empezando , a veces pones un botón de
 * **2.2.** Investiga en la documentación de Bootstrap y crea una lista con **10 clases** fundamentales. Incluye el nombre de la clase y una breve definición de lo que hace. (Ej: `.container` - Centra y ajusta el ancho del contenido). Procura que la lista incluya clases de layout (grid), componentes y utilidades.
 * **2.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Bootstrap en un proyecto.
 
-**[ESPACIO PARA TU RESPUESTA 2]**
+**[ RESPUESTA PREGUNTA 2
+    2.1. La filosofía de Bootstrap se basa en  componentes ya listos para usar, como si fueran piezas de lego. En vez de diseñar cada elemento desde cero, Bootstrap ya trae cosas como botones, menús de navegación, tarjetas, formularios y más, todos con estilos que ya se ven bien.
+Es como cuando se arma algo con piezas prefabricadas - no tienes que moldear cada pieza desde cero, solo las tomas y las ensamblas como necesites. Todos estos componentes están diseñados para que funcionen bien juntos y se vean coherentes, entonces tu página web no termina pareciendo un frankenstein de estilos diferentes.
+
+2.2.  10 clases fundamentales de Bootstrap:
+
+.container - Crea un contenedor que centra el contenido y le pone un ancho máximo para que no se estire demasiado en pantallas grandes.
+.row - Define una fila dentro del sistema de grid, donde puedes colocar columnas para organizar el contenido horizontalmente.
+.col - Crea una columna que se ajusta automáticamente dentro de una fila, sirve para dividir el espacio en partes.
+.btn - Convierte un botón o enlace en un botón con el estilo básico de Bootstrap, se ve más profesional que un botón normal.
+.navbar - Crea una barra de navegación, ese menú que ves arriba en muchas páginas web con los enlaces principales.
+.card - Hace una tarjeta (como una caja) donde puedes poner contenido como imágenes, texto o botones de forma organizada.
+.d-flex - Activa flexbox en un elemento, que es una forma más fácil de alinear y distribuir elementos dentro de un contenedor.
+.text-center - Centra el texto horizontalmente, útil para títulos o párrafos que quieres que estén en el medio.
+.mb-3 - Añade un margen en la parte de abajo (margin-bottom) del elemento, el número indica qué tan grande es el espacio.
+.img-fluid - Hace que una imagen sea responsiva, o sea que se ajuste al tamaño de la pantalla sin desbordarse.
+
+2.3. Ventajas y desventajas de Bootstrap:
+
+Ventajas:
+
+Rapidez para desarrollar: puedes armar una página decente en poco tiempo porque no tienes que estar escribiendo CSS para cada cosa. Solo se ponen las clases y ya tienes algo que funciona y se ve bien.
+Funciona en todos los dispositivos: Bootstrap ya tiene todo configurado para que tu página se vea bien en celular, tablet o computadora. No tienes que estar haciendo mil pruebas ni escribiendo media queries (que todavía no las entiendo muy bien la verdad).
+
+Desventajas:
+
+Muchas páginas se ven parecidas: Como mucha gente usa Bootstrap y usa los mismos componentes, a veces se siente que todas las páginas se parecen. Es como cuando todos en clase usan la misma plantilla de PowerPoint, se nota.
+El archivo es pesado: Bootstrap trae un montón de código, incluso cosas que probablemente no vas a usar en tu proyecto. Esto hace que tu página tarde un poquito más en cargar, aunque dicen que hay formas de optimizarlo pero aún no llego a esa parte.]**
 
 ---
 
