@@ -220,4 +220,34 @@ Lo más sensato es elegir un solo framework según las necesidades del proyecto 
 * **6.1.** Crea una comparativa simple que resuma las diferencias clave entre Bootstrap, Tailwind CSS y una metodología como BEM para CSS puro. Considera al menos los siguientes criterios: **Curva de Aprendizaje**, **Nivel de Personalización**, **"Limpieza" del HTML** y **Velocidad de prototipado**.
 * **6.2.** ¿En qué tipo de proyecto recomendarías usar **Bootstrap**? ¿En cuál **Tailwind CSS**? ¿Y en cuál optarías por **CSS Puro + BEM**? Justifica tu respuesta basándote en las fortalezas y debilidades de cada enfoque.
 
-**[ESPACIO PARA TU RESPUESTA 6]**
+**[6.1. Comparativa entre Bootstrap, Tailwind CSS y BEM:
+
+Curva de Aprendizaje
+Bootstrap :baja - Se aprenden los componentes y ya se puede empezar a trabajar rápido.
+Tailwind CSS - Media - Hay que familiarizarse con muchas clases de utilidad y sus nombres.
+CSS Puro + BEM : Alta - Requiere entender bien CSS desde cero y seguir la metodología de nombres
+
+Nivel de Personalización	
+Bootstrap : Limitado - Se puede modificar pero los componentes tienen un diseño base definido.
+Tailwind CSS: Alto - Se construye todo desde cero combinando utilidades.
+ CSS Puro + BEM: control total del diseño	Total - Se escribe absolutamente todo, sin restricciones de ningún tipo.
+
+"Limpieza" del HTML
+
+Bootstrap :	Limpio - Pocas clases por elemento, el HTML es legible.
+Tailwind CSS: Saturado - Muchas clases en cada elemento, puede verse desordenado.
+CSS Puro + BEM:	Muy limpio - Solo clases semánticas bien nombradas.
+
+Velocidad de Prototipado
+Bootstrap : Muy rápida - Componentes listos para usar de inmediato.
+Tailwind CSS: Rápida - Una vez que se conocen las utilidades, es ágil.
+CSS Puro + BEM: Lenta - Hay que escribir todo el CSS manualmente.
+
+
+6.2. Recomendaciones según el tipo de proyecto:
+Bootstrap:
+Se recomendaría para proyectos que necesiten salir rápido y donde el diseño no sea lo más importante, como aplicaciones administrativas internas, dashboards empresariales o MVPs (productos mínimos viables). También es buena opción cuando se está aprendiendo y se necesita algo funcional sin complicarse mucho. Por ejemplo, si un profesor pide hacer un sistema de gestión para una tienda como proyecto de clase, Bootstrap permite enfocarse en la funcionalidad sin perder tiempo diseñando cada botón.
+Tailwind CSS:
+Se recomendaría para proyectos donde el diseño personalizado es importante y se tiene tiempo para construirlo, como landing pages de empresas, portfolios personales o aplicaciones con identidad visual única. Es ideal cuando se quiere que el sitio no se vea genérico pero tampoco se quiere escribir todo el CSS desde cero. Si alguien está haciendo su portafolio para conseguir trabajo, Tailwind permite crear algo que se vea profesional y diferente.
+CSS Puro + BEM:
+Se recomendaría para proyectos grandes y a largo plazo donde múltiples personas trabajarán en el código, como aplicaciones empresariales complejas o sistemas escalables. También cuando se necesita optimización extrema del rendimiento y control total sobre cada byte de CSS. Es la mejor opción cuando el equipo tiene experiencia y puede mantener la disciplina de seguir la metodología. Por ejemplo, en una empresa de software que mantiene un producto durante años con varios desarrolladores.]**
