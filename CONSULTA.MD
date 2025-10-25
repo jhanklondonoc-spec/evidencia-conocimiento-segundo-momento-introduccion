@@ -7,7 +7,16 @@
 * **1.1.** ¿Qué es un **Framework de CSS**? Explícalo con una analogía del mundo real que no sea de programación (por ejemplo, un kit de bloques de construcción, una plantilla para dibujar, etc.) para facilitar su comprensión.
 * **1.2.** ¿Qué problemas principales vienen a solucionar los frameworks de CSS en el desarrollo web? Menciona y explica al menos dos ventajas clave de utilizarlos.
 
-**[ESPACIO PARA TU RESPUESTA 1]**
+**[SOLUCION  PREGUNTA 1
+1.1. Un Framework de CSS es como una caja de herramientas y materiales pre-fabricados para construir una casa.
+Si imaginamos que queremos  construir una casa desde cero. Podríamos  ir cortando cada tabla, fabricando cada puerta, diseñando cada ventana, pero eso nos tomaría muchísimo tiempo y probablemente algunas cosas no quedarían bien.
+Un framework de CSS sería como si nos  dieran una caja con puertas ya hechas en diferentes tamaños, ventanas pre-diseñadas, paneles de pared listos para ensamblar, etc.  solo tendriamos que elegir qué piezas usar y cómo combinarlas para construir la casa. No tendriamos que construir todo desde cero, pero aún así puedes personalizar cómo se ve al final.
+En el desarrollo web, en vez de escribir todo el código CSS línea por línea para hacer botones, menús, o que la página se vea bien en celulares, el framework ya trae esos estilos listos. Tú solo los usas y adaptas según lo que necesites.
+
+1.2. Los frameworks de CSS solucionan varios problemas que son bastante comunes:
+
+Ahorro de tiempo: Escribir CSS para todo puede ser súper tedioso. Por ejemplo, hacer que una página se vea bien tanto en computadora como en celular (lo que llaman diseño responsivo) requiere escribir un montón de código. Con un framework ya tienes eso resuelto, solo aplicas las clases que ellos te dan y listo. Es como cuando usas una calculadora en vez de hacer las operaciones a mano.
+Consistencia en el diseño: Cuando estás empezando , a veces pones un botón de un color, luego otro botón de otro color diferente y al final la página se ve toda desorganizada. Los frameworks traen estilos predefinidos que hacen que todo se vea uniforme y profesional. Todos los botones tienen el mismo estilo, los espaciados son parejos, los colores combinan... básicamente te ayudan a que no se vea como si 5 personas diferentes hubieran trabajado en la misma página.]**
 
 ---
 
