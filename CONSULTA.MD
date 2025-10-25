@@ -101,7 +101,81 @@ Curva de aprendizaje: Hay que aprenderse o estar consultando todo el tiempo qué
 * **4.2.** ¿Qué problema clave viene a solucionar BEM en el desarrollo con CSS puro? ¿Cómo ayuda a prevenir colisiones de estilos y a hacer el código más mantenible?
 * **4.3.** Muestra un ejemplo de código HTML y CSS para un componente de "tarjeta de producto" (`product-card`) utilizando la sintaxis BEM. El bloque debe tener elementos como un título, una imagen y un botón, y el botón debe tener un modificador para un estado primario (ej. `product-card__button--primary`).
 
-**[ESPACIO PARA TU RESPUESTA 4]**
+**[RESPUESTA PREGUNTA 4
+
+4.1. La metodología BEM es como un sistema de nombres organizado para no perderse cuando se escribe CSS. Cada parte tiene un propósito:
+
+Bloque (Block): Es el componente principal, la cosa grande que se está creando. Por ejemplo, si se está haciendo un menú de navegación, ese sería el bloque. Es independiente y puede existir por sí solo.
+
+Elemento (Element): Son las partes que viven dentro del bloque y que no tienen sentido sin él. Siguiendo el ejemplo del menú, los elementos serían cosas como el logo, los enlaces o el botón de hamburguesa. No existen solos, necesitan al bloque para tener sentido.
+
+Modificador (Modifier): Es una variación del bloque o elemento. Es como decir "este botón es especial porque es el primario" o "este menú está en modo oscuro". Cambia la apariencia o comportamiento pero sigue siendo el mismo componente base.
+
+4.2. El problema principal que resuelve BEM es el desorden total que se puede armar cuando se tienen muchas clases CSS.
+Cuando alguien pone una clase como .button o .title, puede haber otra persona (o uno mismo después) que use el mismo nombre en otra parte y los estilos se empiezan a mezclar y romper cosas. Es un desastre.
+BEM soluciona esto usando nombres súper específicos que dejan claro a qué pertenece cada cosa. Si se ve .menu__item--active, se sabe inmediatamente que es un item del menú que está activo, no se va a confundir con un .item de otra parte. Esto hace que el código sea más fácil de entender y modificar sin miedo a romper algo en otro lado de la página.
+
+4.3. Ejemplo de una tarjeta de producto con BEM:
+
+HTML:
+html<article class="product-card">
+  <img src="producto.jpg" alt="Producto" class="product-card__image">
+  <h3 class="product-card__title">Zapatillas Deportivas</h3>
+  <p class="product-card__price">$200.000</p>
+  <button class="product-card__button product-card__button--primary">
+    Agregar al carrito
+  </button>
+</article>
+
+CSS:
+css/* Bloque */
+.product-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 300px;
+}
+
+/* Elementos */
+.product-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.product-card__title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #333;
+}
+
+.product-card__price {
+  font-size: 20px;
+  color: #007bff;
+  margin: 10px 0;
+}
+
+.product-card__button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Modificador */
+.product-card__button--primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.product-card__button--primary:hover {
+  background-color: #0056b3;
+}
+En este ejemplo se puede ver cómo todo está organizado: el bloque product-card tiene sus elementos (imagen, título, precio, botón) y el botón tiene un modificador --primary que lo hace especial. Si después se necesita otro tipo de botón, solo se crea otro modificador como --secondary sin tocar el resto del código.]**
 
 ---
 
